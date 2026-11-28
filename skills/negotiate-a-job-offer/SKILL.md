@@ -42,4 +42,6 @@ Accepting a counter-offer makes sense only if pay was the main reason for leavin
 
 ## If the OffLadder tools are connected
 
+`find_career_guide` also covers asking for a raise or a promotion; for those, use the `ask-for-a-raise-or-promotion` skill.
+
 `browse_career_guides` with topic `interviews` lists the pay and offer guides; `find_career_guide` answers one question, such as "how do I negotiate a job offer" or "compare two job offers", and `read_career_guide` returns it in full.

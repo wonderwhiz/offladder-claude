@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.offladder/offladder",
+  "title": "OffLadder",
+  "description": "Career coach: test a career, look up or compare jobs and what AI changes, plan your runway.",
+  "version": "1.3.0",
+  "websiteUrl": "https://offladder.com/claude",
+  "repository": { "url": "https://github.com/wonderwhiz/offladder-claude", "source": "github" },
+  "icons": [{ "src": "https://offladder.com/icon-512x512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://offladder.com/claude/mcp" }]
+}
