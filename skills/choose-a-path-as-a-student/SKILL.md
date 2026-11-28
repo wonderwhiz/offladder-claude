@@ -25,4 +25,5 @@ At this stage the risk isn't picking the wrong thing forever; it's picking witho
 
 - `find_career_guide` covers what to do with psychology, business, biology and computer science degrees, changing your major, graduating without a plan, apprenticeships, sixth form and university choices, graduate jobs, first jobs and teen and new-grad resumes, for the UK and the US.
 - `explore_career_directions` and `find_career_experiment` give directions and a first test.
+- `compare_jobs` puts two or three jobs they're weighing side by side, and `browse_jobs` lists the jobs written about in one field.
 - `start_my_reading` links to OffLadder's short onboarding, which is for ages 13 and up.

@@ -1,6 +1,6 @@
 ---
 name: future-proof-against-ai
-description: Look at how AI is likely to change someone's job, task by task, and which directions to test next. Use for "will AI take my job", "careers safe from AI", "is my job at risk from automation" or "what should I learn because of AI".
+description: Look at how AI is likely to change someone's job, task by task, and which directions to test next. Use for "will AI take my job", "will AI replace accountants" (or any named job), "careers safe from AI", "is my job at risk from automation" or "what should I learn because of AI".
 ---
 
 # Check how AI changes a job, and what to move towards
@@ -25,6 +25,7 @@ No career is guaranteed safe from AI, and confident lists are guesses. A more us
 
 ## If the OffLadder tools are connected
 
+- `look_up_job` with their job and `about` set to `ai` returns OffLadder's guide to what AI changes in that job (it covers more than 200 jobs), or says there isn't one.
 - `check_career_change_facts` with an AI question returns exact quotes from the World Economic Forum on how fast skills are changing, with links.
 - `find_career_guide` covers AI and specific jobs (copywriters, translators, customer service, designers, junior developers, recruiters, admin, accountants, paralegals and more), careers safe from AI, and jobs of the future.
 - `explore_career_directions` with "new jobs AI is creating" returns emerging directions with a test for each.

@@ -28,6 +28,8 @@ Answer with evidence, not reassurance. If the OffLadder tools are connected, `ch
 
 - `find_career_guide` covers career changes at 30, 35, 40 and 50, without going back to school, with no experience, without a pay cut, and after a layoff. `read_career_guide` returns any guide in full.
 - `find_career_experiment` gives a first test for a named field.
+- `plan_career_change_runway` works out from their numbers how many months they can afford to test.
+- `look_up_job` returns what OffLadder has written about the job they're leaving (what people move on to) and the one they're heading for (how people get in).
 
 ## Rules
 

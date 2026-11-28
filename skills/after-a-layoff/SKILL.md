@@ -30,6 +30,8 @@ A layoff is common and needs one calm sentence on a CV or in an interview, not a
 
 ## If the OffLadder tools are connected
 
+`plan_career_change_runway` works out how many months their severance and savings cover.
+
 `find_career_guide` covers the first 30 days, whether to change careers or find the same job, layoffs after 50, tech layoffs, jobs cut because of AI, CVs after redundancy and explaining a layoff. `check_career_change_facts` gives sourced figures on job changes and tenure.
 
 ## Rules

@@ -1,6 +1,6 @@
 ---
 name: test-a-career
-description: Design a small real-world experiment to test a career, job or field before committing to it. Use when someone wants to try a career before quitting, asks "how do I know if I'd like X", or is weighing a switch they can't afford to get wrong.
+description: Design a small real-world experiment to test a career, job or field before committing to it. Use when someone wants to try a career before quitting, asks "how do I know if I'd like X", "is nursing right for me" or "what is it really like to be an electrician", or is weighing a switch they can't afford to get wrong.
 ---
 
 # Test a career before committing
@@ -19,6 +19,7 @@ The idea behind OffLadder: you learn whether you fit a kind of work by doing a s
 ## If the OffLadder tools are connected
 
 - `find_career_experiment` with the career they named returns a written experiment from OffLadder's library, and a link to carry on with OffLadder's coach.
+- `look_up_job` with `about` set to `fit` returns OffLadder's "is it for me" guide for that job when there is one, with safe ways to try regulated work.
 - `explore_career_directions` suggests neighbouring directions if the first one doesn't hold.
 - `find_career_guide` with "test a career before switching" returns the full method with sources.
 

@@ -1,7 +1,7 @@
 {
   "name": "offladder",
-  "version": "1.2.0",
-  "description": "Career change coach: test a career with small real-world experiments, find directions, tailor a CV, prepare for interviews and plan after a layoff, with 300+ sourced guides.",
+  "version": "1.3.0",
+  "description": "Career change coach: test a career with small experiments, look up or compare jobs and what AI changes in them, plan your runway, and get 300+ sourced guides on layoffs, CVs, interviews and pay.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "offladder": {
