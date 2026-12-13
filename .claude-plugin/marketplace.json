@@ -5,13 +5,13 @@
     "email": "hello@offladder.com"
   },
   "metadata": {
-    "description": "OffLadder's career-change coach for Claude."
+    "description": "OffLadder's career coach for Claude: career exploration, career changes, AI and work, layoffs, CVs, interviews and pay."
   },
   "plugins": [
     {
       "name": "offladder",
       "source": "./",
-      "description": "Career-change coach: test a career with a small real-world experiment, look up or compare jobs and how AI is changing them, work out how long you can afford a change, and get help with layoffs, job search, CVs and resumes, cover letters, interviews, offers, pay and quitting well. 36 skills and OffLadder's no-login connector with 12 read-only tools and 300+ sourced career guides."
+      "description": "Career coach: explore careers, change jobs, see what AI changes in your work, recover after a layoff, and land a job with CVs, cover letters, interviews and pay. 36 skills plus OffLadder's no-login connector: 12 read-only tools over 1,500+ career guides and toolkits and 300+ job write-ups."
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "name": "offladder",
   "displayName": "OffLadder",
-  "version": "1.3.0",
-  "description": "Career-change coach: test a career with a small real-world experiment, look up or compare jobs and how AI is changing them, work out how long you can afford a change, and get help with layoffs, job search, CVs and resumes, cover letters, interviews, offers, pay and quitting well. 36 skills and OffLadder's no-login connector with 12 read-only tools and 300+ sourced career guides.",
+  "version": "1.4.0",
+  "description": "Career coach: explore careers, change jobs, see what AI changes in your work, recover after a layoff, and land a job with CVs, cover letters, interviews and pay. 36 skills plus OffLadder's no-login connector: 12 read-only tools over 1,500+ career guides and toolkits and 300+ job write-ups.",
   "author": {
     "name": "OffLadder",
     "email": "hello@offladder.com",
     "url": "https://offladder.com"
   },
-  "homepage": "https://offladder.com/claude",
+  "homepage": "https://offladder.com/assistants",
   "repository": "https://github.com/wonderwhiz/offladder-claude",
   "license": "MIT",
   "keywords": [
@@ -20,7 +20,9 @@
     "career break",
     "career change",
     "career coach",
+    "career exploration",
     "career gap",
+    "career planning",
     "career quiz",
     "career test",
     "compare careers",
@@ -32,6 +34,7 @@
     "graduates",
     "how to become",
     "interview",
+    "interview preparation",
     "job application",
     "job offer",
     "job search",
@@ -40,6 +43,7 @@
     "linkedin",
     "midlife career change",
     "pay raise",
+    "portfolio",
     "promotion",
     "quit my job",
     "redundancy",
@@ -49,13 +53,16 @@
     "retraining",
     "return to work",
     "salary negotiation",
+    "singapore",
+    "skillsfuture",
     "students",
     "teenagers",
+    "what can i do with my degree",
     "will ai replace my job"
   ],
   "privacyPolicyUrl": "https://offladder.com/privacy",
   "icon": ".claude-plugin/icon.png",
-  "documentationUrl": "https://offladder.com/claude",
+  "documentationUrl": "https://offladder.com/assistants",
   "supportUrl": "mailto:hello@offladder.com",
   "termsOfServiceUrl": "https://offladder.com/terms"
 }
