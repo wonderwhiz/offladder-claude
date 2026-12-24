@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "purpose": "Peer practice only. Do not use to rank applicants.",
+  "activity": "workshop.md",
+  "prompts": [
+    {
+      "skill": "Ownership",
+      "listen_for": "A decision the speaker made",
+      "question": "What did you personally decide?",
+      "exercise": "https://offladder.com/answers/greatest-achievement-interview-question#job-practice"
+    },
+    {
+      "skill": "Trade-off",
+      "listen_for": "A realistic cost or constraint",
+      "question": "What did you give up by choosing that option?",
+      "exercise": "https://offladder.com/answers/behavioral-interview-questions#job-practice"
+    },
+    {
+      "skill": "Communication",
+      "listen_for": "A clear update to a named role",
+      "question": "Who hears the news first, and when?",
+      "exercise": "https://offladder.com/answers/panel-interview#job-practice"
+    },
+    {
+      "skill": "Evidence",
+      "listen_for": "An observable sign of success",
+      "question": "How would you confirm the outcome?",
+      "exercise": "https://offladder.com/answers/competency-based-interview-questions#job-practice"
+    }
+  ]
+}

@@ -16,6 +16,8 @@ Made by [OffLadder](https://offladder.com), whose AI coach Laddie helps people f
 
 **Applying this week?** [Practise with three real job descriptions](./JOB-APPLICATIONS.md). Compare a first draft with an example, rehearse a follow-up question and go straight to the employer’s application form. No installation required.
 
+**Preparing for an interview or running a job club?** [Open the free practice library](./job-practice/README.md) for printable exercises, a work sample, study cards, and a way to check where CV word matching can go wrong.
+
 ## What it can help you do
 
 - **Find a direction**: explore kinds of work from what you enjoy, compare jobs side by side and design a small experiment before you commit.
