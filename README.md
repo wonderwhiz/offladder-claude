@@ -14,6 +14,8 @@ No OffLadder account or API key is needed.
 
 Made by [OffLadder](https://offladder.com), whose AI coach Laddie helps people find two directions worth testing and try a real piece of the work.
 
+**Applying this week?** [Practise with three real job descriptions](./JOB-APPLICATIONS.md). Compare a first draft with an example, rehearse a follow-up question and go straight to the employer’s application form. No installation required.
+
 ## What it can help you do
 
 - **Find a direction**: explore kinds of work from what you enjoy, compare jobs side by side and design a small experiment before you commit.
