@@ -1,0 +1,10 @@
+"Test","Job description","CV or resume","Closest line","Shared words","Check the wording"
+"Closest line","Excel budget reports","Scheduled supplier calls.
+Prepared budget reports in Excel.","Prepared budget reports in Excel.","Excel, budget, reports",""
+"Word endings","Train staff and manage budgets","Trained new staff and managed a budget.","Trained new staff and managed a budget.","Train, staff, manage, budgets",""
+"Related wording","Resolve customer complaints","Handled client grievances.","","","Resolve, customer, complaints"
+"Tool names","SQL","Queried MySQL tables.","","","SQL"
+"Negation","Python and SQL","I did not use Python or SQL.","I did not use Python or SQL.","Python, SQL",""
+"Separate lines","SQL and forecasting","Wrote SQL queries.
+Handled forecasting for retail sales.","Wrote SQL queries.","SQL",""
+"One shared word","Python automation for inventory forecasting","Built a Python app.","","","automation, inventory, forecasting"

@@ -1,0 +1,139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OffLadder//Job Practice 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:job-practice-20270104-1@offladder.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Practice 1 of 10 · Decide whether a vacancy deserves an hour
+DESCRIPTION:Read the requirements twice. Circle the ones you must have on d
+ ay one. For each\, jot down one piece of evidence or one question for the 
+ recruiter.\n\nhttps://offladder.com/answers/is-this-job-worth-applying-for
+ #job-practice
+URL:https://offladder.com/answers/is-this-job-worth-applying-for#job-practi
+ ce
+END:VEVENT
+BEGIN:VEVENT
+UID:job-practice-20270104-2@offladder.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Practice 2 of 10 · Rescue one achievement from your last role
+DESCRIPTION:Before rewriting your CV\, list three things teammates asked yo
+ u to fix. Pick one and complete “When ___ kept going wrong\, I changed _
+ __ and we saw ___.”\n\nhttps://offladder.com/answers/cv-after-redundancy
+ #job-practice
+URL:https://offladder.com/answers/cv-after-redundancy#job-practice
+END:VEVENT
+BEGIN:VEVENT
+UID:job-practice-20270104-3@offladder.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+TRANSP:TRANSPARENT
+SUMMARY:Practice 3 of 10 · Replace a vague summary with two specifics
+DESCRIPTION:Try this opening with your own details. “Hotel receptionist w
+ ho handles group bookings and resolves billing queries on night shifts.”
+  Underline the two tasks the employer will recognise.\n\nhttps://offladder
+ .com/answers/resume-summary-examples#job-practice
+URL:https://offladder.com/answers/resume-summary-examples#job-practice
+END:VEVENT
+BEGIN:VEVENT
+UID:job-practice-20270104-4@offladder.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+TRANSP:TRANSPARENT
+SUMMARY:Practice 4 of 10 · Open with the problem you can solve
+DESCRIPTION:Choose a duty from the ad and begin with a time you did it. For
+  a busy returns desk\, try “Last December I handled exchanges while keep
+ ing the collection queue moving.” Then explain how.\n\nhttps://offladder
+ .com/answers/how-to-start-a-cover-letter#job-practice
+URL:https://offladder.com/answers/how-to-start-a-cover-letter#job-practice
+END:VEVENT
+BEGIN:VEVENT
+UID:job-practice-20270104-5@offladder.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:Practice 5 of 10 · Build a story around one decision
+DESCRIPTION:Answer “Tell me about a time you missed a deadline.” Give t
+ he reason in one sentence\, then describe who you told\, what you changed 
+ and how the next deadline went. Time yourself for one minute.\n\nhttps://o
+ ffladder.com/answers/behavioral-interview-questions#job-practice
+URL:https://offladder.com/answers/behavioral-interview-questions#job-practi
+ ce
+END:VEVENT
+BEGIN:VEVENT
+UID:job-practice-20270104-6@offladder.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+TRANSP:TRANSPARENT
+SUMMARY:Practice 6 of 10 · Get a date before leaving an interview
+DESCRIPTION:Rehearse asking “What is the next decision\, and when would i
+ t make sense to check back?” Record their answer alongside the role befo
+ re your next call.\n\nhttps://offladder.com/answers/how-long-to-hear-back-
+ after-interview#job-practice
+URL:https://offladder.com/answers/how-long-to-hear-back-after-interview#job
+ -practice
+END:VEVENT
+BEGIN:VEVENT
+UID:job-practice-20270104-7@offladder.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+TRANSP:TRANSPARENT
+SUMMARY:Practice 7 of 10 · Compare two jobs on the same terms
+DESCRIPTION:Put base pay\, guaranteed hours\, travel time and days on site 
+ side by side. Keep any discretionary bonus on its own line and flag the de
+ tails you still need.\n\nhttps://offladder.com/answers/raise-when-changing
+ -jobs#job-practice
+URL:https://offladder.com/answers/raise-when-changing-jobs#job-practice
+END:VEVENT
+BEGIN:VEVENT
+UID:job-practice-20270104-8@offladder.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+TRANSP:TRANSPARENT
+SUMMARY:Practice 8 of 10 · Try two communications jobs in ten minutes
+DESCRIPTION:A campus concert has moved indoors. Write a 25-word update for 
+ ticket holders and a two-sentence pitch to a local reporter. Which would y
+ ou put in your portfolio?\n\nhttps://offladder.com/answers/communications-
+ degree-jobs#job-practice
+URL:https://offladder.com/answers/communications-degree-jobs#job-practice
+END:VEVENT
+BEGIN:VEVENT
+UID:job-practice-20270104-9@offladder.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:Practice 9 of 10 · Put dates on your career change
+DESCRIPTION:Work backwards from a possible interview date. Block time for a
+  work sample\, feedback and applications. Which step depends on someone el
+ se\, and how much slack will you leave?\n\nhttps://offladder.com/answers/h
+ ow-long-does-a-career-change-take#job-practice
+URL:https://offladder.com/answers/how-long-does-a-career-change-take#job-pr
+ actice
+END:VEVENT
+BEGIN:VEVENT
+UID:job-practice-20270104-10@offladder.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+TRANSP:TRANSPARENT
+SUMMARY:Practice 10 of 10 · Scope an AI product pilot
+DESCRIPTION:A support team wants AI to draft replies. Write a product brief
+  naming the first type of ticket to test\, one measure of success and a mi
+ stake serious enough to stop the pilot.\n\nhttps://offladder.com/answers/a
+ i-product-manager#job-practice
+URL:https://offladder.com/answers/ai-product-manager#job-practice
+END:VEVENT
+END:VCALENDAR
