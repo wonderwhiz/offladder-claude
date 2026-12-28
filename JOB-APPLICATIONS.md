@@ -1,64 +1,64 @@
 # Three job applications worth practising this week
 
-**24 December 2026 · OffLadder** · New York, London and Hyderabad
+**28 December 2026 · OffLadder** · Remote US, London and Bengaluru
 
-Each employer had an application form on the date above. Check the employer’s page for the current status and full requirements. Apply directly there. OffLadder has no recruiting relationship with these employers.
+Each employer had an application form on 28 December. Check the full requirements and apply directly on the employer’s page. OffLadder has no recruiting relationship with these employers.
 
-Pick the role closest to your experience. Try writing one line of evidence before reading the sample. The examples are fictional. Keep only details you could explain in an interview.
+Pick one exercise and write your own line before reading the example. All three CV examples are fictional. Use only details you can explain in an interview.
 
-## New graduate software engineer · Authentic
+## Client Operations Associate · Rithum
 
-**[Read the role and apply at Authentic](https://job-boards.greenhouse.io/authenticinsurance/jobs/4114318009)** · On site in New York City, US
+**[Read the role and apply at Rithum](https://job-boards.greenhouse.io/rithum/jobs/8474205)** · Remote within the US
 
-The employer accepts a web app you built in class or on your own. Check the degree and graduation requirements. A prior internship appears on the wish list.
+Rithum counts internships and relevant coursework towards its customer support and data entry requirements. You must live and work in the US and be available Monday to Friday, 8 am to 5 pm Eastern time.
 
 **Your exercise**  
-Find one bug where you had to follow a request from the browser to the database. Name what a user saw, where the problem was and how you proved the fix worked.
+Think of a time two records disagreed. Write down what you spotted, who could confirm the right figure and what you changed once you had an answer.
 
 | Starting point | A more useful resume line |
 | --- | --- |
-| Built a booking app using React and Python. | Fixed duplicate bookings in a class project by adding a database constraint and testing two requests for the same slot. |
+| Updated prices in a spreadsheet. | Spotted a mismatch between a supplier’s price list and our order sheet, confirmed the price per case with the buyer and corrected the sheet before dispatch. |
 
 **Interview question**  
-Why could two requests still get through if you disabled the submit button?
+A supplier quotes $48 per case and your system shows $4 per item. What would you check before changing either price?
 
-## Player data analyst intern · Take-Two
+## Software Engineer Intern (2027) · Cloudflare
 
-**[Read the placement and apply at Take-Two](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494557)** · London, UK
+**[Read the internship and apply at Cloudflare](https://job-boards.greenhouse.io/cloudflare/jobs/8245211)** · London, UK
 
-This placement is for second-year undergraduates on a placement course. Check that you can work full time from July 2027 to August 2028 and meet the office attendance requirement.
+Cloudflare welcomes personal projects. Check that you can work full time for at least 12 weeks in 2027 and spend three to five days a week in the London office.
 
 **Your exercise**  
-Choose one report you made in a quantitative course. Where could a duplicate record change your conclusion? Show the check you made and how it affected the result.
+Choose a feature you built. Describe what a user saw when something went wrong, then name a test that shows how your change helped.
 
 | Starting point | A more useful CV line |
 | --- | --- |
-| Analysed player activity using SQL. | Found duplicate player IDs in a university dataset, recalculated weekly retention and explained why the original chart overstated it. |
+| Built a weather app in JavaScript. | Labelled saved forecasts with their original date and tested my weather app offline across midnight to check that the date stayed correct. |
 
 **Interview question**  
-If five players each open the game twice, which question needs a count of five and which needs a count of ten?
+Your app still shows yesterday’s forecast after the connection returns. How would you tell whether the app requested fresh data?
 
-## L1 support representative · Redwood Software
+## Program Analyst · Karya
 
-**[Read the role and apply at Redwood](https://job-boards.greenhouse.io/redwoodsoftware/jobs/4396152009)** · Hyderabad, India
+**[Read the role and apply at Karya](https://job-boards.greenhouse.io/karya/jobs/5415057008)** · Bengaluru, India
 
-The L1 title can be misleading if you are looking for a first job. The posting asks for two to three years in support and looks for experience diagnosing software problems.
+Switching from operations or research? Karya includes both in its three to five years of relevant experience. SQL is required.
 
 **Your exercise**  
-Recall one ticket you escalated. Which test narrowed the problem down? Explain your contribution separately from the engineer’s fix. Leave out customer names, identifiers and private logs.
+Pick a report that changed a team decision. Name the data source, the comparison you made and what the team did differently.
 
 | Starting point | A more useful CV line |
 | --- | --- |
-| Handled API tickets and worked with engineering. | Reproduced a failed sync using a test account, isolated the missing permission and gave engineering the steps to repeat it. |
+| Prepared weekly reports on late orders. | Used SQL to compare packing times with courier pickups in dispatch logs, prompting the team to move the final pickup 30 minutes later. |
 
 **Interview question**  
-What would you check first if the same request worked for one account and failed for another?
+The day shift had 12 late orders out of 600 and the night shift had 6 out of 100. Which shift had the higher late rate, and what would you check before changing staffing?
 
 ## Try it on your own vacancy
 
-1. Copy one requirement from the employer’s page. Find the line in your CV that best demonstrates it.
-2. [Compare the wording on OffLadder](https://offladder.com/cv?utm_source=github&utm_medium=referral&utm_campaign=application_practice&utm_content=20261224#match). The word check works in your browser without sign-up. It can miss synonyms. A shared word alone proves nothing.
-3. Read the line aloud and answer the follow-up question. If you cannot explain a claim, revise it before applying.
+1. Underline one requirement. Find the line in your CV that best demonstrates it.
+2. Cover the skill name. Can a reader still tell what you did and how you checked your work?
+3. If useful, [compare the wording on OffLadder](https://offladder.com/cv?utm_source=github&utm_medium=referral&utm_campaign=application_practice&utm_content=20261228#match). The word check can miss synonyms. A keyword match alone cannot show how you used a skill.
 
 **Already using this plugin?** Try this prompt with a public requirement and a made-up or anonymised example.
 
