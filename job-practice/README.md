@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | Choose a vacancy | [Read three job ads like a recruiter](REQUIREMENTS.md) | A shortlist of requirements you can prove |
 | Change careers through an apprenticeship | [Compare two paid reception roles](field-notes/adult-apprenticeships.md) | A way to tell which qualifications you need and which are preferred |
+| Check a remote job before a career fair | [Can I work from my state?](field-notes/remote-work-location.md) | A shortlist and one question about mandatory training |
 | Improve a CV | [Seven checks you can repeat](bench/README.md) | A way to catch misleading word matches |
 | Change fields | [Do a project assistant task](workshop/PROJECT-ASSISTANT.md) | A short work sample with a marking key |
 | Rehearse an interview | [Take a role in a practice interview](kit/workshop.md) | Feedback and a second attempt |
